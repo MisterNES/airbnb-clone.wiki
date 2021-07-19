@@ -10,10 +10,10 @@
 * Shows a list of available spots along with an image
 * Game can be commented on and rated(bonus)
 
-##Comments
+## Comments
 
 * Logged in users can comment and edits/delete comments
 
-##Ratings
+## Ratings
 
 * Logged in users can rate locations
