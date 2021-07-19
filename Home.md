@@ -1,6 +1,6 @@
 # Airbnb!!!
 
-[## Feature List](https://github.com/MisterNES/airbnb-clone/wiki/)
+## [Feature List](https://github.com/MisterNES/airbnb-clone/wiki/)
 List of features needed for MVP (Minimum Viable Product)
 
 ## User Stories
