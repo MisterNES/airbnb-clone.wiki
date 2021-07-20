@@ -18,8 +18,8 @@ startDate      | string          | not null
 endDate        | string          | not null
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
-*userId references Users table
-*placeId references Places table
+* userId references Users table
+* placeId references Places table
 
 # `Places`
   column name  |    data type    | details
@@ -45,5 +45,5 @@ placeId        | integer         | not null, foreign key
 rating         | number          |
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
-*userId references Users table
-*placeId references Places table
+* userId references Users table
+* placeId references Places table
