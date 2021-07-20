@@ -25,7 +25,8 @@ updatedAt      | date/time       | not null
   column name  |    data type    | details
 -------------- | --------------- | -------
 id             | integer         | not null, primary key
-content        | text            | not null
+title          | string          | not null
+description    | text            | not null
 userId         | integer         | not null, foreign key
 bookingId      | integer         | not null, foreign key
 ratingId       | integer         | not null, foreign key
@@ -43,6 +44,7 @@ id             | integer         | not null, primary key
 userId         | integer         | not null, foreign key
 placeId        | integer         | not null, foreign key
 rating         | number          | not null
+comment        | text            |
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
 * userId references Users table
