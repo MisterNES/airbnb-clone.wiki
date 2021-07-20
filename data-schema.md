@@ -26,6 +26,7 @@ updatedAt      | date/time       | not null
 -------------- | --------------- | -------
 id             | integer         | not null, primary key
 title          | string          | not null
+imageUrl       | string          | not null, unique
 description    | text            | not null
 userId         | integer         | not null, foreign key
 bookingId      | integer         | not null, foreign key
