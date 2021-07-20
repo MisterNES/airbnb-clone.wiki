@@ -8,11 +8,11 @@
 ## Interactions
 
 * Shows a list of available spots along with an image
-* Game can be commented on and rated(bonus)
+* Locations can be commented on and rated(bonus)
 
 ## Comments
 
-* Logged in users can comment and edits/delete comments
+* Logged in users can comment and edit/delete comments
 
 ## Ratings
 
