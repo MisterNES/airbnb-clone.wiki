@@ -29,8 +29,6 @@ title          | string          | not null
 imageUrl       | string          | not null, unique
 description    | text            | not null
 userId         | integer         | not null, foreign key
-bookingId      | integer         | not null, foreign key
-ratingId       | integer         | not null, foreign key
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
 * bookingId references Bookings table
