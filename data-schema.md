@@ -2,13 +2,11 @@
   column name  |    data type    | details
 -------------- | --------------- | -------
 id             | integer         | not null, primary key
-username       | string          | not null, unique, indexed
-email          | string          | not null, unique, indexed
+username       | string          | not null, unique
+email          | string          | not null, unique
 hashedPassword | binary string   | not null
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
-* Index on `username`
-* Index on `email`
 
 # `Bookings`
   column name  |    data type    | details
@@ -27,7 +25,7 @@ updatedAt      | date/time       | not null
 id             | integer         | not null, primary key
 content        | text            | not null
 userId         | integer         | not null, foreign key
-bookingId      | integer         | not null, indexed, foreign key
+bookingId      | integer         | not null, foreign key
 ratingId       | integer         | not null, foreign key
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
@@ -36,10 +34,8 @@ updatedAt      | date/time       | not null
   column name  |    data type    | details
 -------------- | --------------- | -------
 id             | integer         | not null, primary key
-userId         | integer         | not null, indexed, foreign key
-placeId        | integer         | not null, indexed, foreign key
+userId         | integer         | not null, foreign key
+placeId        | integer         | not null, foreign key
+rating         | number          |
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
-* `userId` references `Users` table
-* `gameId` references `Games` table
-* Unique Index on `[userId, gameId]`
