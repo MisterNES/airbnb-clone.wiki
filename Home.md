@@ -1,4 +1,6 @@
-# Airbnb!!!
+# AirVenue!
+
+AirVenue, an [AirBnb](https://www.airbnb.com) clone, is a website for event hosts to discover event venues and book them.
 
 ## [Feature List](https://github.com/MisterNES/airbnb-clone/wiki/feature-list)
 List of features needed for MVP (Minimum Viable Product)
