@@ -28,6 +28,7 @@ id             | integer         | not null, primary key
 content        | text            | not null
 userId         | integer         | not null, foreign key
 bookingId      | integer         | not null, indexed, foreign key
+ratingId       | integer         | not null, foreign key
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
 
