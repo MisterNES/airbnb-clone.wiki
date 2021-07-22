@@ -28,12 +28,8 @@ id             | integer         | not null, primary key
 title          | string          | not null
 imageUrl       | string          | not null, unique
 description    | text            | not null
-userId         | integer         | not null, foreign key
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
-* bookingId references Bookings table
-* userId references Users table
-* ratingId references Ratings table
 
 
 # `Ratings`
