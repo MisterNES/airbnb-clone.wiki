@@ -27,6 +27,8 @@ updatedAt      | date/time       | not null
 id             | integer         | not null, primary key
 title          | string          | not null
 imageUrl       | string          | not null, unique
+city           | string          | not null
+state          | string          | not null
 description    | text            | not null
 createdAt      | date/time       | not null
 updatedAt      | date/time       | not null
